@@ -1,0 +1,13 @@
+Run AI risk assessment.
+
+Read:
+- data/project-document.md
+- data/ai-generated-content.md
+- RISK-RUBRIC.md
+
+Follow AGENTS.md exactly.
+
+Write the completed assessment to:
+output/risk-assessment.md
+
+After writing it, reread the report and verify that every rating is supported by evidence and that the recommendation follows the decision rules.
